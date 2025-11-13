@@ -924,6 +924,11 @@ message Config {
        * Brazil 902MHz
        */
       BR_902 = 26;
+
+      /*
+       * EU 868 - Narrow with guard bands
+       */
+      EU_NARROW = 27;
     }
 
     /*
@@ -978,6 +983,26 @@ message Config {
        * It is not legal to use in all regions due to this wider bandwidth.
        */
       SHORT_TURBO = 8;
+
+      /*
+       * Narrow bandwidth, approximately equivalent to LongFast
+       */
+      NARROW_SLOW = 9;
+
+      /*
+       * Narrow bandwidth, approximately equivalent to MediumSlow
+       */
+      NARROW_MODERATE = 10;
+
+      /*
+       * Narrow bandwidth, approximately equivalent to MediumFast
+       */
+      NARROW_FAST = 11;
+
+      /*
+       * Narrow bandwidth, approximately equivalent to ShortSlow
+       */
+      NARROW_TURBO = 12;
     }
 
     /*
